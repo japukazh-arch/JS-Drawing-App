@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smiley</title>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;     
+            justify-content: center; 
+            background-color:green;
+            font-family: Arial, sans-serif;
+        }
+        h1,h2 {
+            color: #1a3c6e;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>PUKAZH GNANA VAENDHAR J (26019545)</h1>
+</body>
+<canvas id="myCanvas" width="300" height="300" style="border: 1px solid cyan;"></canvas>
+<script>
+    let canvas=document.getElementById("myCanvas");
+    let ctx=canvas.getContext("2d");
+
+    ctx.beginPath();
+    ctx.arc(150,150,100,0,2*Math.PI);
+    ctx.fillStyle="yellow";
+    ctx.fill();
+
+    ctx.beginPath();
+    ctx.arc(115,120,10,0,2*Math.PI);
+    ctx.fillStyle=("black");
+    ctx.fill();
+
+    ctx.beginPath();
+    ctx.arc(185,120,10,0,2*Math.PI);
+    ctx.fillStyle=("black");
+    ctx.fill();
+
+    ctx.beginPath();
+    ctx.arc(150,150,50,0,Math.PI);
+    ctx.strokeStyle=("black");
+    ctx.lineWidth="5";
+    ctx.stroke();
+
+    ctx.beginPath();
+    ctx.arc(150,150,100,0,2*Math.PI);
+    ctx.strokeStyle=("black");
+    ctx.lineWidth="2";
+    ctx.stroke();
+</script>
+</html>
