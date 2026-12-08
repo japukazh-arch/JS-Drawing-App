@@ -23,6 +23,8 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
 ```
+//smiley.html
+
 <!DOCTYPE html>
 <html>
 <head>
@@ -83,7 +85,7 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 ```
 ## OUTPUT
 
-JS-Drawing-App/Screenshot (74).png
+<img width="1920" height="1080" alt="Screenshot (74)" src="https://github.com/user-attachments/assets/4c928e48-2c7c-4e1c-b810-16cae87c2fc1" />
 
 ## RESULT
 Thus the program for creating Smiley using HTML5 Canvas graphics is successfully executed.
